@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <title>Adivinhação</title>
+</head>
+
+<!-- 
+1- Titulo para o jogo "jogo de adivinhação"
+2- Mensagem inicial explicando como o jogo funciona
+3- Campo de input para jogador inserir o palpite
+4- Botao com o texto "chutar"
+5- tag <p> para exibir as mensagens do jogo (dicas, resultado, etc)
+6- tag <p> para exibir tentativas restantes
+-->
+
+<body>
+    <header>
+        <h1>Jogo da Adivinhação</h1>
+        <a href="">Faq</a>
+        <a href="">Login</a>
+    </header>
+    <main>
+        <div class="container">
+            <h2>ADIVINHE!</h2>
+            <p>O jogo consiste em tentar adivinhar um número entre 1 e 100, recebendo dicas durante os chutes. Boa
+                sorte!
+            </p>
+            <form>
+                <input id="numero" type="number" placeholder="Chute...">
+                <button type="button" onclick="analisarChute()">Chutar</button>
+            </form>
+            <p id="mensagem"></p>
+            <p id="tentativas"></p>
+            <button id="resetar" style="display: none;" onclick="resetarJogo()">Jogar Novamente</button>
+        </div>
+
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+
+<footer>
+
+    <p>&copy; 2025 Gustavo - Todos os direitos reservados</p>
+    <p>Conecte-se comigo:</p>
+    <a href="https://www.instagram.com/lilbieber?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">Instagram</a>
+    <a href="">Linkedin</a>
+
+</footer>
+
+</html>

@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Permanent+Marker&family=Rubik:ital,wght@0,300..900;1,300..900&family=Russo+One&family=Silkscreen:wght@400;700&display=swap');
+
+* {
+
+    padding: 0px;
+    margin: 0px;
+    text-decoration: none;
+    box-sizing: border-box;
+
+}
+
+/*corpo total do site*/
+
+
+body {
+    font-family: "Silkscreen", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 1.5rem;
+    background-color: rgba(220, 220, 220, 0.5);
+
+}
+
+/*cabeçalho*/
+
+header {
+
+    padding: 1rem;
+    border-radius: 0.5rem;
+    border-left-style: solid;
+    border-right-style: solid;
+    border-width: 0.2rem;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    border-color: rgb(129, 128, 128);
+
+}
+
+header h1 {
+
+    text-align: left;
+    font-family: "Silkscreen", sans-serif;
+
+}
+
+header a:hover {
+
+    transition: 0.2s;
+
+    color: rgb(183, 192, 174);
+    border-width: 0.1rem;
+    border-radius: 0.5rem;
+    padding: 0.2rem;
+    border-style: dashed;
+    border-color: black;
+    transform: scale(1.04);
+
+}
+
+header a {
+
+    color: black;
+
+}
+
+/*classe feita para estilizar uma "box" específica*/
+
+.container {
+
+    padding: 1.5rem;
+    margin-top: 4rem;
+    width: 20rem;
+    height: 30rem;
+    border-radius: 1rem;
+
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: justify;
+
+    box-shadow: 1px 1px 30px 1.5px rgba(0, 0, 0, 0.2);
+    background-image: url(fundoadv.png);
+    background-size: 480px;
+
+}
+
+.container h2 {
+
+    padding: 1rem
+
+}
+
+.container p {
+
+    padding: 1rem
+
+}
+
+/*estilização do formulário*/
+
+form {
+
+    padding: 1rem
+
+}
+
+/*rodapé*/
+
+footer {
+
+    padding: 3rem;
+    width: 100%;
+
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+/*caixa de entrada*/
+
+input {
+
+    padding: 0.4rem;
+    height: 1.5rem;
+    width: 9rem;
+    border-radius: 1rem;
+    border: 0;
+
+    background-color: transparent;
+    color: rgb(255, 255, 255);
+    box-shadow: 1px 1px 4px 0.2px rgba(0, 0, 0, 0.2);
+
+    font-family: "Silkscreen", sans-serif;
+
+}
+
+input::placeholder {
+
+    color: white;
+
+}
+
+
+/*botões*/
+
+button {
+
+    margin: 0.3rem;
+    border-width: 0rem;
+    border-radius: 1rem;
+    padding: 0.2rem;
+
+    background-color: transparent;
+    color: rgb(245, 245, 245);
+    box-shadow: 1px 1px 4px 1px rgba(0, 0, 0, 0.5);
+
+    font-family: "Silkscreen", sans-serif;
+
+}
+
+button:hover {
+
+    transition: 0.5s;
+
+    background-color: aquamarine;
+    transform: scale(1.1);
+    cursor: pointer;
+    color: rgb(71, 71, 71);
+
+}
+
+footer a:hover {
+
+    transition: 0.2s;
+
+    color: rgb(255, 127, 138);
+    text-decoration: underline;
+    transform: scale(1.1);
+
+}
